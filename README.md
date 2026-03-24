@@ -15,6 +15,13 @@ docker-compose up -d
 ```bash
 docker-compose ps
 
+Если нужно изменить настройки, отредактируйте файл .env
+BACKEND_PORT=8080                          # Порт backend сервера
+MESSAGE=Hello from Effective Mobile!        # Текст ответа
+NGINX_PORT=80                               # Внутренний порт nginx
+NGINX_HOST_PORT=80                          # Внешний порт на хосте
+
+
 ## Архитектура проекта
 
 Browser → Nginx → Backend
